@@ -1,0 +1,15 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: rgb(182,89,89);
+    color:  rgb(247,138,156);
+    text-align: center;
+}
+ul{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 30vm;
+}
